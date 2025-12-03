@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="5" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-03T13:26:53 IST" name="Suite" finished-at="2025-12-03T13:33:28 IST" duration-ms="394929">
+    <groups>
+    </groups>
+    <test started-at="2025-12-03T13:26:53 IST" name="Test" finished-at="2025-12-03T13:33:28 IST" duration-ms="394929">
+      <class name="DemoWebShopTestcases.DemoWebShopLoginTests">
+        <test-method is-config="true" signature="setup()[pri:0, instance:DemoWebShopTestcases.DemoWebShopLoginTests@162be91c]" started-at="2025-12-03T13:26:59 IST" name="setup" finished-at="2025-12-03T13:28:30 IST" duration-ms="90740" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="Verify_Userlogin_Into_Demo_Web_Shop_App()[pri:1, instance:DemoWebShopTestcases.DemoWebShopLoginTests@162be91c]" started-at="2025-12-03T13:28:30 IST" name="Verify_Userlogin_Into_Demo_Web_Shop_App" description="Login into demo web shop app" finished-at="2025-12-03T13:28:43 IST" duration-ms="13150" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Verify_Userlogin_Into_Demo_Web_Shop_App -->
+        <test-method is-config="true" signature="captureScreenshot(org.testng.ITestResult)[pri:0, instance:DemoWebShopTestcases.DemoWebShopLoginTests@162be91c]" started-at="2025-12-03T13:28:43 IST" name="captureScreenshot" finished-at="2025-12-03T13:28:43 IST" duration-ms="10" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Verify_Userlogin_Into_Demo_Web_Shop_App status=SUCCESS method=DemoWebShopLoginTests.Verify_Userlogin_Into_Demo_Web_Shop_App()[pri:1, instance:DemoWebShopTestcases.DemoWebShopLoginTests@162be91c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureScreenshot -->
+        <test-method signature="Verify_Menu_Items_On_Home_Page()[pri:2, instance:DemoWebShopTestcases.DemoWebShopLoginTests@162be91c]" started-at="2025-12-03T13:28:43 IST" name="Verify_Menu_Items_On_Home_Page" finished-at="2025-12-03T13:28:44 IST" duration-ms="700" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Verify_Menu_Items_On_Home_Page -->
+        <test-method is-config="true" signature="captureScreenshot(org.testng.ITestResult)[pri:0, instance:DemoWebShopTestcases.DemoWebShopLoginTests@162be91c]" started-at="2025-12-03T13:28:44 IST" name="captureScreenshot" finished-at="2025-12-03T13:28:44 IST" duration-ms="5" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Verify_Menu_Items_On_Home_Page status=SUCCESS method=DemoWebShopLoginTests.Verify_Menu_Items_On_Home_Page()[pri:2, instance:DemoWebShopTestcases.DemoWebShopLoginTests@162be91c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureScreenshot -->
+        <test-method signature="Verify_Captured_Screenshot_Of_Home_Page()[pri:3, instance:DemoWebShopTestcases.DemoWebShopLoginTests@162be91c]" started-at="2025-12-03T13:28:44 IST" name="Verify_Captured_Screenshot_Of_Home_Page" finished-at="2025-12-03T13:28:45 IST" duration-ms="537" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Verify_Captured_Screenshot_Of_Home_Page -->
+        <test-method is-config="true" signature="captureScreenshot(org.testng.ITestResult)[pri:0, instance:DemoWebShopTestcases.DemoWebShopLoginTests@162be91c]" started-at="2025-12-03T13:28:45 IST" name="captureScreenshot" finished-at="2025-12-03T13:28:45 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Verify_Captured_Screenshot_Of_Home_Page status=SUCCESS method=DemoWebShopLoginTests.Verify_Captured_Screenshot_Of_Home_Page()[pri:3, instance:DemoWebShopTestcases.DemoWebShopLoginTests@162be91c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureScreenshot -->
+        <test-method signature="Verify_Build_your_own_expensive_computer_page()[pri:4, instance:DemoWebShopTestcases.DemoWebShopLoginTests@162be91c]" started-at="2025-12-03T13:28:45 IST" name="Verify_Build_your_own_expensive_computer_page" finished-at="2025-12-03T13:28:57 IST" duration-ms="12030" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Verify_Build_your_own_expensive_computer_page -->
+        <test-method is-config="true" signature="captureScreenshot(org.testng.ITestResult)[pri:0, instance:DemoWebShopTestcases.DemoWebShopLoginTests@162be91c]" started-at="2025-12-03T13:28:57 IST" name="captureScreenshot" finished-at="2025-12-03T13:28:57 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Verify_Build_your_own_expensive_computer_page status=SUCCESS method=DemoWebShopLoginTests.Verify_Build_your_own_expensive_computer_page()[pri:4, instance:DemoWebShopTestcases.DemoWebShopLoginTests@162be91c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureScreenshot -->
+        <test-method signature="Verify_Shopping_cart_page()[pri:5, instance:DemoWebShopTestcases.DemoWebShopLoginTests@162be91c]" started-at="2025-12-03T13:28:57 IST" name="Verify_Shopping_cart_page" finished-at="2025-12-03T13:29:14 IST" duration-ms="17714" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Verify_Shopping_cart_page -->
+        <test-method is-config="true" signature="captureScreenshot(org.testng.ITestResult)[pri:0, instance:DemoWebShopTestcases.DemoWebShopLoginTests@162be91c]" started-at="2025-12-03T13:29:14 IST" name="captureScreenshot" finished-at="2025-12-03T13:29:14 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Verify_Shopping_cart_page status=SUCCESS method=DemoWebShopLoginTests.Verify_Shopping_cart_page()[pri:5, instance:DemoWebShopTestcases.DemoWebShopLoginTests@162be91c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureScreenshot -->
+        <test-method signature="Verify_Confirmation_order_on_Checkout_Page()[pri:6, instance:DemoWebShopTestcases.DemoWebShopLoginTests@162be91c]" started-at="2025-12-03T13:29:14 IST" name="Verify_Confirmation_order_on_Checkout_Page" finished-at="2025-12-03T13:32:30 IST" duration-ms="195198" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[java.util.concurrent.TimeoutException
+Build info: version: '4.38.0', revision: '6b412e825c*'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.16'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [73d9865ab8dbe2e11cf1bf8ad66f13bc, clickElement {id=f.A4BB4B7DDFED2D13942307D8542EC0B5.d.DBED7E11B28191D2A4DDC831264FAEAA.e.194}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.177, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\PRIME\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51538}, goog:processID: 2264, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51538/devtoo..., se:cdpVersion: 142.0.7444.177, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (73d9865ab8dbe2e11cf1bf8ad66f13bc)] -> xpath: //*[@id='payment-info-buttons-container']/input]
+Session ID: 73d9865ab8dbe2e11cf1bf8ad66f13bc]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: java.util.concurrent.TimeoutException
+Build info: version: '4.38.0', revision: '6b412e825c*'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.16'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [73d9865ab8dbe2e11cf1bf8ad66f13bc, clickElement {id=f.A4BB4B7DDFED2D13942307D8542EC0B5.d.DBED7E11B28191D2A4DDC831264FAEAA.e.194}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.177, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\PRIME\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51538}, goog:processID: 2264, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51538/devtoo..., se:cdpVersion: 142.0.7444.177, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (73d9865ab8dbe2e11cf1bf8ad66f13bc)] -> xpath: //*[@id='payment-info-buttons-container']/input]
+Session ID: 73d9865ab8dbe2e11cf1bf8ad66f13bc
+at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute(JdkHttpClient.java:427)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:212)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+at jdk.internal.reflect.GeneratedMethodAccessor2.invoke(Unknown Source)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+at jdk.proxy2/jdk.proxy2.$Proxy30.click(Unknown Source)
+at DemoWebShopPageObjects.CheckoutPage.verifyCheckOutPage(CheckoutPage.java:80)
+at DemoWebShopTestcases.DemoWebShopLoginTests.Verify_Confirmation_order_on_Checkout_Page(DemoWebShopLoginTests.java:90)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
+Caused by: java.util.concurrent.TimeoutException
+at java.base/java.util.concurrent.CompletableFuture$Timeout.run(CompletableFuture.java:2874)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+at java.base/java.lang.Thread.run(Thread.java:840)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Verify_Confirmation_order_on_Checkout_Page -->
+        <test-method is-config="true" signature="captureScreenshot(org.testng.ITestResult)[pri:0, instance:DemoWebShopTestcases.DemoWebShopLoginTests@162be91c]" started-at="2025-12-03T13:32:30 IST" name="captureScreenshot" finished-at="2025-12-03T13:33:26 IST" duration-ms="56405" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Verify_Confirmation_order_on_Checkout_Page status=FAILURE method=DemoWebShopLoginTests.Verify_Confirmation_order_on_Checkout_Page()[pri:6, instance:DemoWebShopTestcases.DemoWebShopLoginTests@162be91c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureScreenshot -->
+        <test-method is-config="true" signature="closebrowser()[pri:0, instance:DemoWebShopTestcases.DemoWebShopLoginTests@162be91c]" started-at="2025-12-03T13:33:26 IST" name="closebrowser" finished-at="2025-12-03T13:33:28 IST" duration-ms="2085" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closebrowser -->
+      </class> <!-- DemoWebShopTestcases.DemoWebShopLoginTests -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

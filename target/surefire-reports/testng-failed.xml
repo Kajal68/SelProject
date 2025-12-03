@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Surefire suite]" verbose="0">
+  <test thread-count="5" name="Surefire test(failed)" verbose="0">
+    <classes>
+      <class name="DemoWebShopTestcases.DemoWebShopLoginTests">
+        <methods>
+          <include name="Verify_Captured_Screenshot_Of_Home_Page"/>
+          <include name="Verify_Confirmation_order_on_Checkout_Page"/>
+          <include name="setup"/>
+          <include name="closebrowser"/>
+          <include name="captureScreenshot"/>
+          <include name="Verify_Shopping_cart_page"/>
+          <include name="Verify_Build_your_own_expensive_computer_page"/>
+          <include name="Verify_Menu_Items_On_Home_Page"/>
+          <include name="Verify_Userlogin_Into_Demo_Web_Shop_App"/>
+        </methods>
+      </class> <!-- DemoWebShopTestcases.DemoWebShopLoginTests -->
+    </classes>
+  </test> <!-- Surefire test(failed) -->
+</suite> <!-- Failed suite [Surefire suite] -->

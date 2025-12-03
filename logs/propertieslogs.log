@@ -1,0 +1,20 @@
+[INFO ] 2024-04-21 20:47:52.475 [main] Log - Logged into Myntra
+[INFO ] 2024-04-21 20:57:04.961 [main] Log - Logged into Myntra
+[INFO ] 2024-04-21 20:57:23.277 [main] Log - Quitting the driver
+[INFO ] 2024-04-21 21:06:13.817 [main] Log - Logging in with email: ktpagare03@gmail.com and password: passwd123
+[INFO ] 2024-04-21 21:06:18.005 [main] Log - Successfully displayed the names of menu items and the total count of menu items.
+[INFO ] 2024-04-21 21:06:18.463 [main] Log - Successfully captured the screenshot
+[INFO ] 2024-04-21 21:06:31.897 [main] Log - Successfully added product into cart
+[INFO ] 2024-04-21 21:06:42.388 [main] Log - Successfully accepted terms and conditions on Shopping Cart page
+[INFO ] 2024-04-21 21:06:46.982 [main] Log - Successfully confirmed your order
+[INFO ] 2024-04-22 11:43:00.548 [main] Log - Logging in with email: ktpagare03@gmail.com and password: passwd123
+[INFO ] 2024-04-22 11:43:06.213 [main] Log - Successfully displayed the names of menu items and the total count of menu items.
+[INFO ] 2024-04-22 11:43:06.946 [main] Log - Successfully captured the screenshot
+[INFO ] 2024-04-22 11:43:43.267 [main] Log - Successfully added product into cart
+[INFO ] 2024-04-22 11:43:55.344 [main] Log - Successfully accepted terms and conditions on Shopping Cart page
+[INFO ] 2024-04-22 11:44:15.488 [main] Log - Successfully confirmed your order
+[INFO ] 2025-12-03 13:28:32.502 [main] Log - Logging in with email: ktpagare03@gmail.com and password: passwd123
+[INFO ] 2025-12-03 13:28:44.633 [main] Log - Successfully displayed the names of menu items and the total count of menu items.
+[INFO ] 2025-12-03 13:28:45.187 [main] Log - Successfully captured the screenshot
+[INFO ] 2025-12-03 13:28:57.228 [main] Log - Successfully added product into cart
+[INFO ] 2025-12-03 13:29:14.980 [main] Log - Successfully accepted terms and conditions on Shopping Cart page
